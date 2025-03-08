@@ -6,3 +6,8 @@
 2.create a workflows:
 
 ![image](https://github.com/user-attachments/assets/d507dd65-8c42-4a76-a3ef-6c5d13af5aa7)
+
+
+3.see in the actions:
+
+![image](https://github.com/user-attachments/assets/23339a44-8e72-4471-91e9-b22689bdad92)
