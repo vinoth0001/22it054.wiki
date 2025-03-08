@@ -11,3 +11,8 @@
 3.see in the actions:
 
 ![image](https://github.com/user-attachments/assets/23339a44-8e72-4471-91e9-b22689bdad92)
+
+
+4.see the results in hello_world.yml:
+
+![image](https://github.com/user-attachments/assets/1467179f-b312-46c4-9f1d-9452bf532f54)
